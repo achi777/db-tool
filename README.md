@@ -14,6 +14,8 @@ Connect, browse, query and edit **PostgreSQL · MySQL · MariaDB · SQLite · Or
 
 **[Website & downloads → codemake.co/software](https://codemake.co/software)**
 
+**Also explore:** [Posta for Microsoft Exchange](https://github.com/achi777/posta) · [CodeMake](https://codemake.co/)
+
 ![DBTool main window — connection sidebar, object tree, SQL editor and paginated results grid](docs/images/screenshot-main-window.png)
 
 </div>
